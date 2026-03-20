@@ -6,7 +6,7 @@ Le rapport d'audit détaillé, les recommandations et le mapping OWASP MASVS se 
 
 ---
 
-## 📸 Captures d'écran et Déroulement
+##  Captures d'écran et Déroulement
 
 ### 1. Configuration de l'environnement (Adb & Port Forwarding)
 ![Configuration Environnement](preuves/images/1_configuration_environnement.png)
@@ -22,7 +22,7 @@ Le rapport d'audit détaillé, les recommandations et le mapping OWASP MASVS se 
 
 ---
 
-## 📁 Structure du projet
+##  Structure du projet
 - `rapport_final.md` : Rapport principal incluant vulnérabilités, correctifs et barème.
 - `triage.csv` : CSV listant la criticité et l'impact des vulnérabilités (V1 à V5).
 - `checklist_fin.md` : Grille d'évaluation du TP validant les conformités.
