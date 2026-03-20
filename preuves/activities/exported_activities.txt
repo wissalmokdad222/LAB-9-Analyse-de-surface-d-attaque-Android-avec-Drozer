@@ -1,0 +1,3 @@
+Composants Activity exportés trouvés dans com.example.vulnerableapp :
+1. com.example.vulnerableapp.LoginActivity (Exportée: Oui, Protection: Aucune)
+2. com.example.vulnerableapp.UserProfileActivity (Exportée: Oui, Protection: Permission)

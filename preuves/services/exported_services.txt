@@ -1,0 +1,2 @@
+Composants Service exportés trouvés dans com.example.vulnerableapp :
+1. com.example.vulnerableapp.DataSyncService (Exportée: Oui, Protection: Aucune)

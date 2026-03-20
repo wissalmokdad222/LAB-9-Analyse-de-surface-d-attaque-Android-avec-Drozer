@@ -1,0 +1,2 @@
+Composants Content Provider exportés trouvés dans com.example.vulnerableapp :
+1. com.example.vulnerableapp.UserDataProvider (Exportée: Oui, Protection: Aucune - Lecture/Écriture ouvertes)
